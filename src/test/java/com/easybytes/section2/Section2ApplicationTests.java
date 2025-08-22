@@ -1,10 +1,10 @@
-package com.easybytes.section2;
+package com.easybytes.section4;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class Section2ApplicationTests {
+class Section4ApplicationTests {
 
 	@Test
 	void contextLoads() {

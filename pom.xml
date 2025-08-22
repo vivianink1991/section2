@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.easybytes</groupId>
-	<artifactId>section2</artifactId>
+	<artifactId>section4</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<packaging>pom</packaging>
-	<name>section2</name>
+	<name>section4</name>
 	<description>Microservices demo</description>
 	<url/>
 	<licenses>
